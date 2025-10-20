@@ -1,0 +1,149 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+               "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+#topMenu {
+  background-color: #181818;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.nav-link {
+  color: #D3D3D3 !important;
+  font-size: 0.78rem !important;
+}
+
+.pro {
+  background: url("https://www.apple.com/newsroom/images/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/tile/Apple-iPhone-17-Pro-camera-close-up-250909-lp.jpg.og.jpg?202509301917");
+  height: 470px;
+  background-size: cover;
+  background-position: center top;
+}
+
+.air {
+  background: url("https://www.apple.com/v/iphone-air/c/images/overview/welcome/hero__pkj0eg4w6ki2_xlarge.jpg");
+  height: 450px;
+  background-position: +150px center;
+  background-repeat: no-repeat;
+}
+
+.info-bar-b {
+  background-color: #000;  /* solid black background */
+  height: 250px;
+}
+
+.info-bar-b h1 {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+
+.info-bar-b h3 {  
+  font-weight: 400;
+}
+
+.info-bar-w {
+  background-color: white;  /* solid black background */
+  height: 200px;
+}
+
+.info-bar-w h1 {
+  color: black;
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+
+.info-bar-w h3 {
+  color: black;  /* slightly grayish white for contrast */
+  font-weight: 400;
+}
+
+.buy-btn {
+  color: #0071e3 !important; /* blue text */
+  border: 1px solid #0071e3 !important; /* blue border */
+  background-color: transparent; /* clear background */
+  transition: all 0.3s ease;
+}
+
+.buy-btn:hover {
+  color: #fff !important; /* white text on hover */
+  background-color: #0071e3 !important; /* fill blue */
+}
+
+.learn-btn {
+  color: white; /* blue text */
+  border: 1px solid #0071e3 !important; /* blue border */
+  background-color: #0071e3 !important; /* clear background */
+  transition: all 0.3s ease;
+}
+
+.buy-btn:hover {
+  color: #fff !important; /* white text on hover */
+  background-color: #0071e3 !important; /* fill blue */
+}
+
+#footer {
+  background-color: #f5f5f7;
+  color: #6e6e73;
+  font-size: 0.875rem;
+}
+
+#footer h6 {
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+  color: black;
+}
+
+#footer li {
+  margin-bottom: 0.5rem;
+}
+
+#footer a {
+  text-decoration: none;
+  color: #6e6e73;
+}
+
+#footer a:hover {
+  text-decoration: underline;
+  color: #000;
+}
+
+.blue-text {
+  color: #06c; /* Apple’s link blue */
+}
+
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+.footer .border-top {
+  border-top: 1px solid #d2d2d7 !important;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    text-align: left;
+  }
+  .footer .float-end {
+    float: none !important;
+    display: block;
+    margin-top: 1rem;
+  }
+}
+
+.footer-top {
+  line-height: 1.4;
+  font-size: 12px;
+  color: #6e6e73;
+}
+
+.footer-links a {
+  color: inherit;
+  text-decoration: none;
+  margin: 0 4px;
+}
